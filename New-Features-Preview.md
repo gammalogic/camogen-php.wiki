@@ -14,6 +14,6 @@ alt="Pixelization, random block width factor" />
 
 Status: _work-in-progress_
 
-### SVG Export
+### SVG export
 
 Status: _fully working, to be included in next minor update_ 
