@@ -1,16 +1,14 @@
 This page showcases some experimental features that may be included in future versions of **camogen for PHP**.
 
 ### Polygon offsetting/buffering
-<img src="https://github.com/gammalogic/camogen-php/assets/28597602/31292b3e-2372-4cbc-a4a6-59b6f5234774" width="350" height="350" alt="Polygon offsetting, positive offset" />
-<img src="https://github.com/gammalogic/camogen-php/assets/28597602/1498c88c-6fb0-4412-8dd7-5c93d00ba454" width="350" height="350" alt="Polygon offsetting, negative offset with spots" />
+<img src="https://github.com/gammalogic/camogen-php/assets/28597602/31292b3e-2372-4cbc-a4a6-59b6f5234774" width="350" height="350" alt="Polygon offsetting, positive offset" /> <img src="https://github.com/gammalogic/camogen-php/assets/28597602/1498c88c-6fb0-4412-8dd7-5c93d00ba454" width="350" height="350" alt="Polygon offsetting, negative offset with spots" />
 
 Status: _work-in-progress_
 
 ### Pixelization with random block width/height factor
 
 <img src="https://github.com/gammalogic/camogen-php/assets/28597602/e7c17440-ce54-4693-8893-9edadfe99680" width="350" height="350" 
-alt="Pixelization, random block width factor" />
-<img src="https://github.com/gammalogic/camogen-php/assets/28597602/d3dcb104-4e90-46ef-b41a-4f70c9769b72" width="350" height="350" alt="Pixelization, random block width and height factor" />
+alt="Pixelization, random block width factor" /> <img src="https://github.com/gammalogic/camogen-php/assets/28597602/d3dcb104-4e90-46ef-b41a-4f70c9769b72" width="350" height="350" alt="Pixelization, random block width and height factor" />
 
 Status: _work-in-progress_
 
