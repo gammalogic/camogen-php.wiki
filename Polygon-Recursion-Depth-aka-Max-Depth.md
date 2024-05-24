@@ -1,6 +1,6 @@
 In order to draw unique, randomized patterns, **camogen for PHP** uses a single "seed" polygon that fills the entire drawing area as its initial starting point and then splits this polygon into two new polygons (A and B). Each of these new polygons are then split into two new polygons, and the process continues until the user-specified maximum recursion depth has been reached or the new polygons are smaller than the user-specified minimum polygon size. The polygons are split at a randomized distance along each side, which means that the same starting parameters will normally result in different designs.
 
-The `max_depth` parameter can be used in conjunction with the `polygon_size` to create different pattern sizes:
+The `max_depth` parameter can be used in conjunction with the `polygon_size` parameter to create different pattern sizes:
 
 `'polygon_size' => 400`
 
