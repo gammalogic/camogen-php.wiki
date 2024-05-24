@@ -10,4 +10,4 @@ The `max_depth` parameter can be used in conjunction with the `polygon_size` par
 
 <img src="https://github.com/gammalogic/camogen-php/assets/28597602/24ad96a9-c147-4187-b9da-9376ea832d5e" width="350" height="350" alt="Maximum recursion depth example (polygon size 150)" />
 
-As shown in the above examples, setting the maximum recursion depth above 15 would not have much effect (except for very large images) because by that point all of the polygons will generally be smaller than the minimum polygon size.
+As shown in the above examples, setting the maximum recursion depth above 15 would not have much effect (except for very large images) because by that point all of the new polygons will generally be smaller than the minimum polygon size.
