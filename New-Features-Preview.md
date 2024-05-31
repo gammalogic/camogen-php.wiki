@@ -12,6 +12,13 @@ alt="Pixelization, random block width factor" /> <img src="https://github.com/ga
 
 Status: _work-in-progress_
 
+### Spot grouping  (Poisson-disc sampling aka blue noise)
+
+<img src="https://github.com/gammalogic/camogen-php/assets/28597602/7da901aa-a36b-4404-8a01-72274d93e383" width="350" height="350" 
+alt="Grouped spots, single instance" /> <img src="https://github.com/gammalogic/camogen-php/assets/28597602/41315958-3e1f-4347-8e73-b45d23cf33e9" width="350" height="350" alt="Grouped spots, multiple instances" />
+
+Status: _work-in-progress_
+
 ### SVG export
 
 Status: _fully working, to be included in next minor update_ 
