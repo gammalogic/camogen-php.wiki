@@ -21,4 +21,4 @@ Status: _work-in-progress_
 
 ### SVG export
 
-Status: _fully working, to be included in next minor update_ 
+Status: now added - see 1bb63ba for details
