@@ -21,4 +21,4 @@ Status: _work-in-progress_
 
 ### SVG export
 
-Status: now added - see 1bb63ba for details
+Status: now added - see [1bb63ba](https://github.com/gammalogic/camogen-php/commit/1bb63ba67951d23e75ece54bfc116379dc8f06ab) for changes
