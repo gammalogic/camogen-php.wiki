@@ -21,7 +21,7 @@ Status: _work-in-progress_
 
 ### Irregularly drawn spots with color contrasted fills/outlines
 
-<img src="https://github.com/gammalogic/camogen-php/assets/28597602/a4ea8e31-2c9f-4c1f-94e8-004d45910bee" width="350" height="350" 
+<img src="https://github.com/gammalogic/camogen-php/assets/28597602/939feaa3-0215-41e3-836c-e8a2e0c3f803" width="350" height="350" 
 alt="Irregularly drawn spots with color contrasted fills and single color outlines" /> <img src="https://github.com/gammalogic/camogen-php/assets/28597602/93375b36-b4aa-4549-bd73-983f4e508b7d" width="350" height="350" alt="Irregularly drawn spots with color contrasted fills/outlines" />
 
 Status: _work-in-progress_
